@@ -6,6 +6,15 @@
 
 ![2](https://user-images.githubusercontent.com/73387606/155317526-0848c213-3fd6-496f-bed7-ba738f9213ae.png)
 ## JAVA
-* 
+* All the front-end logic has been written in Android Java
+* OOP techniques are used to reduce the complexity of classes
+* Used to connect back-end with UI of the app
+
+![3](https://user-images.githubusercontent.com/73387606/155318538-b554f30a-6de7-495b-a0de-90b42fcdb00d.png)
+## MySQL
+* This is used as an open-source relational database management system
+* All the back-end of application managed in here using table structure
+* The WebAPI is deployed using the Apache server
+
 
 
