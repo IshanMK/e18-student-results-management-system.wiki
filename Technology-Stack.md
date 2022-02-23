@@ -1,5 +1,4 @@
-
-![1](https://user-images.githubusercontent.com/73387606/155317870-a3abd567-e1cc-4904-84e4-3f43708cc03c.jpg)
+![1](https://user-images.githubusercontent.com/73387606/155318086-229d47fb-0f3c-49eb-8a72-b90871208d9f.jpg)
 ## Android Studio
 * This is developed by Android Studio
 * Used Android version 9.0 (Pie) as the minimum android version that supports this app.
