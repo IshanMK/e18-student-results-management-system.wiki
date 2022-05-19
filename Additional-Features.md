@@ -1,5 +1,3 @@
 ## Additional Features
-* Can get marks as pdf report
-* Visualize the marks with course average marks
-* Import/ Export locally unique files for the app
+* User can calculate average GPA for remaining subjects to achieve the expected GPA in On-going semester.
 
