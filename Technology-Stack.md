@@ -39,7 +39,6 @@
 * PHP is used for connecting Back-End database to application.
 * Also used for get data from database and store data to database.
 
-![PHP-logo svg](https://user-images.githubusercontent.com/73770142/169366935-563974e0-eb14-4237-b795-85288165b317.png)
-
+![PHP](https://user-images.githubusercontent.com/73770142/169368294-338f5894-31cf-467a-827f-7c1676fae954.png)
 
 
