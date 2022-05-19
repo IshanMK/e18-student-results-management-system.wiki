@@ -35,3 +35,11 @@
 ![icons8-xml-64](https://user-images.githubusercontent.com/73770142/169361417-2c6ee437-0e26-4ed2-b214-71c8f18c207f.png)
 
 
+## PHP
+* PHP is used for connecting Back-End database to application.
+* Also used for get data from database and store data to database.
+
+![PHP-logo svg](https://user-images.githubusercontent.com/73770142/169366935-563974e0-eb14-4237-b795-85288165b317.png)
+
+
+
