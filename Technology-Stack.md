@@ -1,3 +1,5 @@
+# Technologies that are use for Development
+
 ## Android Studio
 * This is developed by Android Studio
 * Used Android version 9.0 (Pie) as the minimum android version that supports this app.
