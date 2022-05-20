@@ -9,3 +9,5 @@
 * [Database Design](https://github.com/IshanMK/e18-student-results-management-system/wiki/Database-Design)
 ### Additional Features
 * [Additional Features](https://github.com/IshanMK/e18-student-results-management-system/wiki/Additional-Features)
+### User Guide
+* [User Guide](https://github.com/IshanMK/e18-student-results-management-system/wiki/User-Guide)
